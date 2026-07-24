@@ -1,4 +1,4 @@
-package com.example.examplemod.hud;
+package com.owopk.owo.hud;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.FontRenderer;
@@ -38,7 +38,7 @@ public class ExampleHUD {
         final FontRenderer fr = Minecraft.getMinecraft().fontRendererObj;
 
         // for example here we draw text on the screen
-        final String text = "ExampleText";
+        final String text = "owo";
         fr.drawStringWithShadow(text, (right - fr.getStringWidth(text)) / 2f, bottom / 4f, 0xFFFFFF);
 
     }

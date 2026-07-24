@@ -1,4 +1,4 @@
-package com.example.examplemod.config;
+package com.owopk.owo.config;
 
 import net.minecraftforge.common.config.Configuration;
 

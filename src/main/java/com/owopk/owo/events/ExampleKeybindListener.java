@@ -1,4 +1,4 @@
-package com.example.examplemod.events;
+package com.owopk.owo.events;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.settings.KeyBinding;
@@ -10,7 +10,7 @@ import org.lwjgl.input.Keyboard;
 
 public class ExampleKeybindListener {
 
-    private final KeyBinding exampleKeybind = new KeyBinding("exampleKey", Keyboard.KEY_J, "ExampleMod");
+    private final KeyBinding exampleKeybind = new KeyBinding("exampleKey", Keyboard.KEY_J, "OWOPK");
 
     public ExampleKeybindListener() {
         // you need to register your keybind for it to show up in the settings menu

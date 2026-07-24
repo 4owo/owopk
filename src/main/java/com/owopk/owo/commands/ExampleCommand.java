@@ -1,4 +1,4 @@
-package com.example.examplemod.commands;
+package com.owopk.owo.commands;
 
 import net.minecraft.command.CommandBase;
 import net.minecraft.command.ICommandSender;
