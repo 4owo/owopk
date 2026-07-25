@@ -169,7 +169,7 @@ public class Tier extends CommandBase {
             boolean solved = false;
             boolean exact = args.length > 1 && args[1].equalsIgnoreCase("exact");
 
-            for (double i=Math.floor(maxHeight+1.25); i>minSlime-1; i--) {
+            for (double i=Math.floor(maxHeight+1.25); i>minSlime-4; i--) {
                 for (double[] squeeze : squeezes) {
                     double jump;
                     double v;
